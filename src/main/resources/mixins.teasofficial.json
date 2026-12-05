@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "minVersion": "0.8.5",
+  "package": "com.nekogan.teasofficial.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "plugin": "com.nekogan.teasofficial.mixin.DreamRelicsMixinPlugin",
+  "mixins": [
+    "DreamRelicsTimeHourglassMixin",
+    "EnchantalCoolerRecipeMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

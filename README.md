@@ -22,9 +22,24 @@ Some of the code is borrowed from other mods. If any part of this code violates 
 
 ## Runtime
 
-**Game Version:** 1.21.1
+**Game Version:** 1.20.1
 
-**NeoForge:** 21.1.213
+**Forge:** 47.4.28
+
+---
+
+## Compatibility
+
+The mod includes a narrow runtime compatibility patch for:
+
+- Ars Delight 1.2.2
+- L2 Library 2.5.6+
+- Youkai's Homecoming 2.7+
+
+The patch only removes the `final` flag from `DelegateBlockImpl.isPathfindable`
+so Ars Delight's `JellyBlock` can be loaded when newer L2 Modular Block
+versions are selected. The third-party mods remain separate artifacts under
+their own licenses and retain their own mod IDs.
 
 ---
 

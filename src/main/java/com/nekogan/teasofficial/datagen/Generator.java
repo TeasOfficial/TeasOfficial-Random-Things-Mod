@@ -5,11 +5,12 @@ import com.nekogan.teasofficial.datagen.recipes.VajraRepices;
 import com.nekogan.teasofficial.datagen.server.BlocksTag;
 import com.nekogan.teasofficial.datagen.server.ItemsTag;
 import net.minecraft.data.DataGenerator;
-import net.neoforged.bus.api.SubscribeEvent;
-import net.neoforged.fml.common.EventBusSubscriber;
-import net.neoforged.neoforge.data.event.GatherDataEvent;
+import net.minecraftforge.data.event.GatherDataEvent;
+import net.minecraftforge.eventbus.api.SubscribeEvent;
+import net.minecraftforge.fml.common.Mod;
+import net.minecraftforge.fml.common.Mod.EventBusSubscriber;
 
-@EventBusSubscriber(modid = Main.MODID)
+@EventBusSubscriber(modid = Main.MODID, bus = EventBusSubscriber.Bus.MOD)
 public class Generator{
     @SubscribeEvent
     public static void onGatherData(GatherDataEvent event) {
@@ -30,10 +31,7 @@ public class Generator{
                 ));
 
         pack.addProvider(packOutput ->
-                new VajraRepices(
-                        packOutput,
-                        registries
-                ));
+                new VajraRepices(packOutput));
 
 
     }

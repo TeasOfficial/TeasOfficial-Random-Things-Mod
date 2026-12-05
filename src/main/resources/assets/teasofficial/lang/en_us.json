@@ -1,16 +1,25 @@
 {
   "itemGroup.teasofficial": "Teas Official",
-  "tooltip.teasofficial.unbreakable": "§cThis tool has infinite durability and cannot be broken.",
-
   "item.teasofficial.vajra": "Vajra",
-  "tooltip.teasofficial.vajra.1": "§6Why GregTech here?!",
-  "tooltip.teasofficial.vajra.2": "§fThe tool breaks all blocks at the same speed.",
-  "tooltip.teasofficial.vajra.3": "§6Used as：§fPickaxe、Axe、Shovel、Wrench.",
-  "tooltip.teasofficial.multitools": "§7§uThis is a Multi Tool.",
+  "key.categories.teasofficial": "Teas Official",
+  "key.teasofficial.open_settings": "Open Vajra Settings",
+  "screen.teasofficial.vajra_settings.title": "Vajra Settings",
+  "screen.teasofficial.vajra_settings.mining_speed": "Mining speed multiplier: %s",
+  "screen.teasofficial.vajra_settings.right_click_actions": "Right-click actions: %s",
+  "screen.teasofficial.vajra_settings.detailed_tooltips": "Detailed tooltips: %s",
+  "screen.teasofficial.vajra_settings.on": "On",
+  "screen.teasofficial.vajra_settings.off": "Off",
+  "screen.teasofficial.vajra_settings.reset": "Reset",
+  "screen.teasofficial.vajra_settings.hint": "Press G to open this menu. These settings belong to your player and save automatically.",
+  "tooltip.teasofficial.vajra.summary": "A multi-purpose tool combining pickaxe, axe, and shovel functions.",
+  "tooltip.teasofficial.vajra.mining": "Breaking time stays roughly the same regardless of block hardness.",
+  "tooltip.teasofficial.vajra.applications": "Usable as: Pickaxe, Axe, Shovel, Wrench",
+  "tooltip.teasofficial.vajra.actions": "Right-click: Strip logs, scrape oxidation or wax, flatten ground, or extinguish campfires",
+  "tooltip.teasofficial.vajra.durability": "Unbreakable",
 
   "item.teasofficial.horn_o_plenty": "Horn o' plenty",
   "tooltip.teasofficial.horn_o_plenty.1": "§7§oIt is filled with the inexhaustible gifts of celebratory fruits.",
 
-  "tooltip.teasofficial.horn_o_plenty.confluence.1": "§e§lConfluence §fOtherworld",
-  "tooltip.teasofficial.horn_o_plenty.confluence.2": "§fRestores 20 health when consumed and grants 1 minute of Potion Sickness."
+  "tooltip.teasofficial.dream_relics.time_hourglass.disabled": "This relic's time acceleration is disabled on this server.",
+  "tooltip.teasofficial.dream_relics.time_hourglass.reason": "Reason: the original effect scans many blocks and can severely stall the server."
 }

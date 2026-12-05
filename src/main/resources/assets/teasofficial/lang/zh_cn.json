@@ -1,16 +1,25 @@
 {
   "itemGroup.teasofficial": "Eh5の茶会",
-  "tooltip.teasofficial.unbreakable": "§c这个工具拥有无限的耐久，无法被破坏",
-
   "item.teasofficial.vajra": "金刚杵",
-  "tooltip.teasofficial.vajra.1": "§6为什么格雷的东西会出现在这里？！",
-  "tooltip.teasofficial.vajra.2": "§f该工具对所有方块破坏速度均相等。",
-  "tooltip.teasofficial.vajra.3": "§6可以作为：§f镐、斧、锹、扳手。",
-  "tooltip.teasofficial.multitools": "§7§u这是一个多用途工具",
+  "key.categories.teasofficial": "Teas Official",
+  "key.teasofficial.open_settings": "打开金刚杵设置",
+  "screen.teasofficial.vajra_settings.title": "金刚杵设置",
+  "screen.teasofficial.vajra_settings.mining_speed": "挖掘速度倍率：%s",
+  "screen.teasofficial.vajra_settings.right_click_actions": "右键多功能：%s",
+  "screen.teasofficial.vajra_settings.detailed_tooltips": "详细提示：%s",
+  "screen.teasofficial.vajra_settings.on": "开启",
+  "screen.teasofficial.vajra_settings.off": "关闭",
+  "screen.teasofficial.vajra_settings.reset": "恢复默认",
+  "screen.teasofficial.vajra_settings.hint": "按 G 打开此菜单；设置跟随玩家并自动保存。",
+  "tooltip.teasofficial.vajra.summary": "一件融合镐、斧与锹功能的多用途工具。",
+  "tooltip.teasofficial.vajra.mining": "无论方块硬度如何，破坏耗时基本一致。",
+  "tooltip.teasofficial.vajra.applications": "可用类型：镐、斧、锹、扳手",
+  "tooltip.teasofficial.vajra.actions": "右键：去皮、刮除氧化或蜡、平整地面、熄灭营火",
+  "tooltip.teasofficial.vajra.durability": "无限耐久，无法损坏",
 
   "item.teasofficial.horn_o_plenty": "丰饶之角",
   "tooltip.teasofficial.horn_o_plenty.1": "§7§o它装了无穷的庆祝水果作为礼物。",
 
-  "tooltip.teasofficial.horn_o_plenty.confluence.1": "§e§l汇流来世 §f联动：",
-  "tooltip.teasofficial.horn_o_plenty.confluence.2": "§f食用后恢复 20 血量，获得 1 分钟 耐药性。"
+  "tooltip.teasofficial.dream_relics.time_hourglass.disabled": "服务器已禁用此遗物的时间加速效果。",
+  "tooltip.teasofficial.dream_relics.time_hourglass.reason": "原因：原效果会扫描大量方块并导致服务器严重卡顿。"
 }
